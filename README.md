@@ -66,3 +66,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🔥 [TikTok 新号 7 天科学养号与垂直打标清单（每日动作表 + 3项验收标准）](./docs/tiktok-7day-account-warmup-sop.md)
 - 🛒 [亚马逊/独立站与 PayPal 收款防关联体检清单（5项红线 + 隔离架构）](./docs/amazon-shopify-paypal-ip-checklist.md)
 - ☁️ [Cloudflare 放行 AI 爬虫与独立站 GEO 加速清单（含 curl 自查命令）](./docs/cloudflare-geo-ai-crawler-fix.md)
+- 💬 [外贸 WhatsApp Business 与 Telegram 防封养号清单（5项底线 + 申诉速查）](./docs/whatsapp-telegram-anti-ban-checklist.md)
