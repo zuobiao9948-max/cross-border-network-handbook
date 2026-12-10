@@ -67,3 +67,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🛒 [亚马逊/独立站与 PayPal 收款防关联体检清单（5项红线 + 隔离架构）](./docs/amazon-shopify-paypal-ip-checklist.md)
 - ☁️ [Cloudflare 放行 AI 爬虫与独立站 GEO 加速清单（含 curl 自查命令）](./docs/cloudflare-geo-ai-crawler-fix.md)
 - 💬 [外贸 WhatsApp Business 与 Telegram 防封养号清单（5项底线 + 申诉速查）](./docs/whatsapp-telegram-anti-ban-checklist.md)
+- 🛍️ [TikTok Shop 多店防关联与达人建联网络自查清单](./docs/tiktok-shop-anti-association-checklist.md)
