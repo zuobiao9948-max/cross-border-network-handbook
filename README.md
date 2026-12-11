@@ -70,3 +70,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🛍️ [TikTok Shop 多店防关联与达人建联网络自查清单](./docs/tiktok-shop-anti-association-checklist.md)
 - 🌐 [跨境团队 OpenWrt 软路由 WireGuard 异地回流实操清单](./docs/openwrt-wireguard-remote-checklist.md)
 - 🎯 [Google Ads 与 Meta BM 广告户防封与投流网络自查清单](./docs/ads-bm-anti-ban-checklist.md)
+- 🔗 [美西优化线路中转 + 美国双 ISP 住宅 IP 链式落地配置清单](./docs/us-isp-chained-proxy-guide.md)
