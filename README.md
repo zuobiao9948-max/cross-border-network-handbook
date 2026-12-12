@@ -72,3 +72,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🎯 [Google Ads 与 Meta BM 广告户防封与投流网络自查清单](./docs/ads-bm-anti-ban-checklist.md)
 - 🔗 [美西优化线路中转 + 美国双 ISP 住宅 IP 链式落地配置清单](./docs/us-isp-chained-proxy-guide.md)
 - 📶 [OpenWrt 软路由多 Wi-Fi SSID 国家隔离与 TikTok 矩阵分流清单](./docs/openwrt-multi-ssid-country-isolation.md)
+- 🤖 [外贸团队共享 AI 账号防封网关与 AIGC 出海工作流清单](./docs/team-ai-account-anti-ban-aigc-workflow.md)
