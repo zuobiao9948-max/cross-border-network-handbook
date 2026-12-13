@@ -74,3 +74,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 📶 [OpenWrt 软路由多 Wi-Fi SSID 国家隔离与 TikTok 矩阵分流清单](./docs/openwrt-multi-ssid-country-isolation.md)
 - 🤖 [外贸团队共享 AI 账号防封网关与 AIGC 出海工作流清单](./docs/team-ai-account-anti-ban-aigc-workflow.md)
 - 🎥 [TikTok 电脑端 OBS / Live Studio 推流防断流与直播级网络清单](./docs/tiktok-obs-live-studio-checklist.md)
+- 🧭 [OpenWrt 软路由分流避坑：国内 ERP 直连与 Fake-IP/Redir-Host 配置清单](./docs/openwrt-routing-fakeip-erp-checklist.md)
