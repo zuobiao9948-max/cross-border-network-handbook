@@ -75,3 +75,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🤖 [外贸团队共享 AI 账号防封网关与 AIGC 出海工作流清单](./docs/team-ai-account-anti-ban-aigc-workflow.md)
 - 🎥 [TikTok 电脑端 OBS / Live Studio 推流防断流与直播级网络清单](./docs/tiktok-obs-live-studio-checklist.md)
 - 🧭 [OpenWrt 软路由分流避坑：国内 ERP 直连与 Fake-IP/Redir-Host 配置清单](./docs/openwrt-routing-fakeip-erp-checklist.md)
+- 📱 [海外云手机 vs 真机阵列 vs 指纹浏览器：TikTok 矩阵防关联避坑清单](./docs/tiktok-cloud-phone-vs-real-phone-matrix.md)
