@@ -77,3 +77,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🧭 [OpenWrt 软路由分流避坑：国内 ERP 直连与 Fake-IP/Redir-Host 配置清单](./docs/openwrt-routing-fakeip-erp-checklist.md)
 - 📱 [海外云手机 vs 真机阵列 vs 指纹浏览器：TikTok 矩阵防关联避坑清单](./docs/tiktok-cloud-phone-vs-real-phone-matrix.md)
 - 🖥️ [跨境店铺用美国 Windows 远程桌面（RDP）还是本地指纹浏览器+静态 IP 自查手册](./docs/cross-border-rdp-vps-vs-fingerprint-browser.md)
+- 🔀 [跨境工作室双宽带接 OpenWrt 软路由主备灾备与固定 IP 不跳变清单](./docs/openwrt-dual-wan-failover-guide.md)
