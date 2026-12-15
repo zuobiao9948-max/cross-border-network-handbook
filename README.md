@@ -78,3 +78,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 📱 [海外云手机 vs 真机阵列 vs 指纹浏览器：TikTok 矩阵防关联避坑清单](./docs/tiktok-cloud-phone-vs-real-phone-matrix.md)
 - 🖥️ [跨境店铺用美国 Windows 远程桌面（RDP）还是本地指纹浏览器+静态 IP 自查手册](./docs/cross-border-rdp-vps-vs-fingerprint-browser.md)
 - 🔀 [跨境工作室双宽带接 OpenWrt 软路由主备灾备与固定 IP 不跳变清单](./docs/openwrt-dual-wan-failover-guide.md)
+- 🍎 [美区 Apple ID 与 Google Play 干净网络及防锁区实操清单](./docs/overseas-apple-id-google-play-clean-network.md)
