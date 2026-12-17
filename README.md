@@ -79,3 +79,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🖥️ [跨境店铺用美国 Windows 远程桌面（RDP）还是本地指纹浏览器+静态 IP 自查手册](./docs/cross-border-rdp-vps-vs-fingerprint-browser.md)
 - 🔀 [跨境工作室双宽带接 OpenWrt 软路由主备灾备与固定 IP 不跳变清单](./docs/openwrt-dual-wan-failover-guide.md)
 - 🍎 [美区 Apple ID 与 Google Play 干净网络及防锁区实操清单](./docs/overseas-apple-id-google-play-clean-network.md)
+- 🔀 [跨境工作室 OpenWrt 主路由 vs 旁路由防漏流实操清单](./docs/openwrt-main-vs-bypass.md)
