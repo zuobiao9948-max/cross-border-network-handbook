@@ -81,3 +81,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🍎 [美区 Apple ID 与 Google Play 干净网络及防锁区实操清单](./docs/overseas-apple-id-google-play-clean-network.md)
 - 🔀 [跨境工作室 OpenWrt 主路由 vs 旁路由防漏流实操清单](./docs/openwrt-main-vs-bypass.md)
 - 💳 [外贸 B2B 领英与 Stripe / Wise / Mercury 收款后台干净网络隔离清单](./docs/linkedin-stripe-wise-clean-ip.md)
+- 🛍️ [Etsy / Temu 本土店 / eBay 防秒封环境清单](./docs/etsy-temu-ebay-anti-ban.md)
