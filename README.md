@@ -82,3 +82,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🔀 [跨境工作室 OpenWrt 主路由 vs 旁路由防漏流实操清单](./docs/openwrt-main-vs-bypass.md)
 - 💳 [外贸 B2B 领英与 Stripe / Wise / Mercury 收款后台干净网络隔离清单](./docs/linkedin-stripe-wise-clean-ip.md)
 - 🛍️ [Etsy / Temu 本土店 / eBay 防秒封环境清单](./docs/etsy-temu-ebay-anti-ban.md)
+- 🔄 [动态轮换住宅 IP vs 静态双 ISP 住宅 IP 选型避坑清单](./docs/dynamic-vs-static-residential-ip.md)
