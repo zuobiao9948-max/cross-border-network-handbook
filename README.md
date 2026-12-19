@@ -84,3 +84,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🛍️ [Etsy / Temu 本土店 / eBay 防秒封环境清单](./docs/etsy-temu-ebay-anti-ban.md)
 - 🔄 [动态轮换住宅 IP vs 静态双 ISP 住宅 IP 选型避坑清单](./docs/dynamic-vs-static-residential-ip.md)
 - 🔌 [TikTok 直播手机有线直连 OpenWrt 软路由防卡顿实操清单](./docs/tiktok-live-wired-ethernet-openwrt.md)
+- 💻 [海外 AI 编程工具与命令行防封防漏流实操清单（TUN vs OpenWrt 透明网关）](./docs/ai-ide-terminal-tun-vs-openwrt-gateway.md)
