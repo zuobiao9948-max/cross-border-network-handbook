@@ -88,3 +88,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🛡️ [OpenWrt 软路由防隐形漏流实操清单：Chrome DoH、iCloud 专用代理与随机 MAC 排错](./docs/openwrt-doh-private-relay-mac-leak-fix.md)
 - 🔄 [跨境高风控账号换设备/团队交接防封实操清单：静态环境无痛平移指南](./docs/account-device-migration-anti-ban.md)
 - 🔍 [双 ISP 与静态住宅 IP 交叉验真与避坑清单](./docs/residential-ip-verification-guide.md)
+- 📡 [TikTok 直播与跨境上传卡顿排障清单（MTU/UDP/BBR/QoS）](./docs/tiktok-live-mtu-udp-qos-troubleshooting.md)
