@@ -89,3 +89,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🔄 [跨境高风控账号换设备/团队交接防封实操清单：静态环境无痛平移指南](./docs/account-device-migration-anti-ban.md)
 - 🔍 [双 ISP 与静态住宅 IP 交叉验真与避坑清单](./docs/residential-ip-verification-guide.md)
 - 📡 [TikTok 直播与跨境上传卡顿排障清单（MTU/UDP/BBR/QoS）](./docs/tiktok-live-mtu-udp-qos-troubleshooting.md)
+- 🛡️ [Shopify 独立站与 GMC 防“虚假陈述”封号环境隔离清单](./docs/shopify-gmc-anti-ban.md)
