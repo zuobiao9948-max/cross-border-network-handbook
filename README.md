@@ -90,3 +90,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🔍 [双 ISP 与静态住宅 IP 交叉验真与避坑清单](./docs/residential-ip-verification-guide.md)
 - 📡 [TikTok 直播与跨境上传卡顿排障清单（MTU/UDP/BBR/QoS）](./docs/tiktok-live-mtu-udp-qos-troubleshooting.md)
 - 🛡️ [Shopify 独立站与 GMC 防“虚假陈述”封号环境隔离清单](./docs/shopify-gmc-anti-ban.md)
+- 🔧 [指纹浏览器静态 IP 与本地代理客户端冲突排障清单](./docs/fingerprint-browser-proxy-conflict.md)
