@@ -93,3 +93,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🔧 [指纹浏览器静态 IP 与本地代理客户端冲突排障清单](./docs/fingerprint-browser-proxy-conflict.md)
 - 📱 [TikTok 海外 eSIM / 实体漫游卡与软路由物理隔离对比排障清单](./docs/tiktok-esim-roaming-vs-soft-router.md)
 - 🛡️ [出海品牌 Reddit / X / Pinterest 社媒矩阵防“影子封禁”实操清单](./docs/reddit-x-pinterest-shadowban-anti-ban.md)
+- 🔌 [跨境工作室光猫改桥接与双 NAT 排障清单（OpenWrt 软路由 / TikTok 直播）](./docs/optical-modem-bridge-double-nat-openwrt.md)
