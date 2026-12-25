@@ -95,3 +95,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🛡️ [出海品牌 Reddit / X / Pinterest 社媒矩阵防“影子封禁”实操清单](./docs/reddit-x-pinterest-shadowban-anti-ban.md)
 - 🔌 [跨境工作室光猫改桥接与双 NAT 排障清单（OpenWrt 软路由 / TikTok 直播）](./docs/optical-modem-bridge-double-nat-openwrt.md)
 - 🎬 [Instagram Reels 与 YouTube Shorts 矩阵防封、防推流跑偏与 AIGC 提效清单](./docs/youtube-shorts-ig-reels-anti-ban.md)
+- 💳 [海外 AI 工具绑卡被拒与扣款秒封退款排查清单](./docs/ai-subscription-card-declined-guide.md)
