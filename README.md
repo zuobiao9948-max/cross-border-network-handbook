@@ -96,3 +96,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🔌 [跨境工作室光猫改桥接与双 NAT 排障清单（OpenWrt 软路由 / TikTok 直播）](./docs/optical-modem-bridge-double-nat-openwrt.md)
 - 🎬 [Instagram Reels 与 YouTube Shorts 矩阵防封、防推流跑偏与 AIGC 提效清单](./docs/youtube-shorts-ig-reels-anti-ban.md)
 - 💳 [海外 AI 工具绑卡被拒与扣款秒封退款排查清单](./docs/ai-subscription-card-declined-guide.md)
+- 📧 [外贸开发信与 TikTok 达人建联 Gmail / Outlook 防进垃圾箱与锁号清单](./docs/gmail-outlook-cold-email-spam-guide.md)
