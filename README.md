@@ -97,3 +97,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🎬 [Instagram Reels 与 YouTube Shorts 矩阵防封、防推流跑偏与 AIGC 提效清单](./docs/youtube-shorts-ig-reels-anti-ban.md)
 - 💳 [海外 AI 工具绑卡被拒与扣款秒封退款排查清单](./docs/ai-subscription-card-declined-guide.md)
 - 📧 [外贸开发信与 TikTok 达人建联 Gmail / Outlook 防进垃圾箱与锁号清单](./docs/gmail-outlook-cold-email-spam-guide.md)
+- 🎬 [TikTok 美区带货防非原创限流与 AIGC 爆款重制实操清单](./docs/tiktok-unoriginal-content-aigc-guide.md)
