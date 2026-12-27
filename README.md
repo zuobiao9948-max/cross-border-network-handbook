@@ -100,3 +100,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🎬 [TikTok 美区带货防非原创限流与 AIGC 爆款重制实操清单](./docs/tiktok-unoriginal-content-aigc-guide.md)
 - 📍 [美国住宅 IP 防“送中”与 Google/TikTok GeoIP 定位校准清单](./docs/us-ip-geoip-china-drift-guide.md)
 - 🛡️ [TikTok 投流户 / BC 商务中心防封与 AIGC 测款清单](./docs/tiktok-ads-bc-anti-ban-guide.md)
+- 🚦 [单条住宅 IP 并发过载排查与 OpenWrt 工作室分流清单](./docs/residential-ip-concurrency-split-guide.md)
