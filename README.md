@@ -101,3 +101,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 📍 [美国住宅 IP 防“送中”与 Google/TikTok GeoIP 定位校准清单](./docs/us-ip-geoip-china-drift-guide.md)
 - 🛡️ [TikTok 投流户 / BC 商务中心防封与 AIGC 测款清单](./docs/tiktok-ads-bc-anti-ban-guide.md)
 - 🚦 [单条住宅 IP 并发过载排查与 OpenWrt 工作室分流清单](./docs/residential-ip-concurrency-split-guide.md)
+- 🔒 [多台手机配了独立住宅 IP 仍同批限流？局域网设备发现与 OpenWrt AP 隔离清单](./docs/openwrt-ap-isolation-lan-anti-ban.md)
