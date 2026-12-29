@@ -104,3 +104,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🔒 [多台手机配了独立住宅 IP 仍同批限流？局域网设备发现与 OpenWrt AP 隔离清单](./docs/openwrt-ap-isolation-lan-anti-ban.md)
 - 🌐 [美西 vs 美东/美中双 ISP 静态住宅 IP 选区与跨州中转实战清单](./docs/us-west-vs-east-residential-ip.md)
 - 🔒 [为什么挂着美国住宅 IP 还是秒封？Clash / OpenWrt 开启自动选择与负载均衡导致 IP 漂移的致命坑与静态锁线实操](./docs/url-test-ip-drift-static-lock.md)
+- 🌍 [TikTok 英国 / 东南亚 / 日本小店与多国社媒矩阵怎么配网络？单国静态住宅 IP 选区、延迟实测与跨区零串线实操](./docs/multi-region-tiktok-residential-ip.md)
