@@ -108,3 +108,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🌐 [NAT 共享中转连坐与独享双线对比清单](./docs/nat-vps-relay-vs-dedicated-route.md)
 - 🛡️ [WebRTC 泄密与时区语言穿帮清零清单](./docs/webrtc-timezone-leak-whoer-fix.md)
 - 🛠️ [OpenWrt 软路由连接数打满、内存 OOM 与闪存写爆排查清单](./docs/openwrt-conntrack-oom-crash-freeze-fix.md)
+- 🧹 [跨境图片视频 EXIF 定位与剪辑元数据清零清单](./docs/media-exif-gps-metadata-leak-fix.md)
