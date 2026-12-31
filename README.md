@@ -107,3 +107,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🌍 [TikTok 英国 / 东南亚 / 日本小店与多国社媒矩阵怎么配网络？单国静态住宅 IP 选区、延迟实测与跨区零串线实操](./docs/multi-region-tiktok-residential-ip.md)
 - 🌐 [NAT 共享中转连坐与独享双线对比清单](./docs/nat-vps-relay-vs-dedicated-route.md)
 - 🛡️ [WebRTC 泄密与时区语言穿帮清零清单](./docs/webrtc-timezone-leak-whoer-fix.md)
+- 🛠️ [OpenWrt 软路由连接数打满、内存 OOM 与闪存写爆排查清单](./docs/openwrt-conntrack-oom-crash-freeze-fix.md)
