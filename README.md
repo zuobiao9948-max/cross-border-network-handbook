@@ -109,3 +109,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🛡️ [WebRTC 泄密与时区语言穿帮清零清单](./docs/webrtc-timezone-leak-whoer-fix.md)
 - 🛠️ [OpenWrt 软路由连接数打满、内存 OOM 与闪存写爆排查清单](./docs/openwrt-conntrack-oom-crash-freeze-fix.md)
 - 🧹 [跨境图片视频 EXIF 定位与剪辑元数据清零清单](./docs/media-exif-gps-metadata-leak-fix.md)
+- 🤖 [跨境自动化脚本与高净值静态住宅 IP 隔离防拖黑清单](./docs/ai-automation-static-ip-isolation.md)
