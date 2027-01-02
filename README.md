@@ -112,3 +112,4 @@ Telegram 交流：https://t.me/lggchina_rt
 - 🤖 [跨境自动化脚本与高净值静态住宅 IP 隔离防拖黑清单](./docs/ai-automation-static-ip-isolation.md)
 - 📡 [跨境直播上行限速与运营商 PCDN 误杀分流排查清单](./docs/tiktok-live-isp-upload-throttling-fix.md)
 - 📡 [OpenWrt 软路由接二级 Mesh 路由器 AP 模式防关联与防漏流清单](./docs/openwrt-mesh-ap-mode-anti-ban.md)
+- ⚡ [跨境电商、TikTok 直播与海外 AI 协议选型避坑清单（Hysteria2 vs VLESS Reality/Trojan）](./docs/hysteria2-vs-vless-reality-tiktok-ai.md)
